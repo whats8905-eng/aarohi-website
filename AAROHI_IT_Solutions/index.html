@@ -1,0 +1,703 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#07111f" />
+  <meta name="description" content="Professional custom PC building for Pune and Kolhapur. Explore gaming, office, student and creator PCs from AAROHI IT SOLUTIONS." />
+  <title>AAROHI IT SOLUTIONS — Custom PCs, Built Around You</title>
+  <link rel="icon" type="image/svg+xml" href="assets/aarohi-mark.svg" />
+  <link rel="alternate icon" type="image/png" href="assets/aarohi-mark.png" />
+  <link rel="apple-touch-icon" href="assets/aarohi-mark.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      var mode = 'night';
+      try {
+        var saved = localStorage.getItem('aarohi-theme-mode');
+        if (saved === 'day' || saved === 'night') mode = saved;
+      } catch (error) {}
+      document.documentElement.setAttribute('data-theme', mode);
+      // Keep the visitor form dismissed within this tab once completed.
+      try {
+        var savedName = (sessionStorage.getItem('aarohi-entry-name') || '').trim();
+        var savedPhone = sessionStorage.getItem('aarohi-entry-phone') || '';
+        var policyAccepted = sessionStorage.getItem('aarohi-entry-policy-accepted') === 'yes';
+        if (sessionStorage.getItem('aarohi-entry-complete') === 'yes' && policyAccepted && savedName.length >= 2 && /^\d{10}$/.test(savedPhone)) {
+          document.documentElement.setAttribute('data-entry-access', 'granted');
+        }
+      } catch (error) {}
+    })();
+  </script>
+</head>
+<body>
+  <!-- Required visitor details gate. This front-end form validates format but does not perform OTP verification. -->
+  <div class="required-entry-gate" id="required-entry-gate" role="presentation" aria-hidden="false">
+    <div class="required-entry-backdrop" aria-hidden="true"></div>
+    <section class="required-entry-card" role="dialog" aria-modal="true" aria-labelledby="required-entry-title" aria-describedby="required-entry-description">
+      <div class="required-entry-brand" aria-hidden="true">
+        <span class="required-entry-brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M4 39 20.8 7.7c1.3-2.4 4.8-2.4 6.1 0L44 39H32.8l-9-17.1L14.8 39H4Z" fill="currentColor"/><path d="M18.4 31.4h15.2l-4.7-8.7h-6.1l-4.4 8.7Z" fill="var(--trial-page, #fff)"/></svg></span>
+        <span><strong>AAROHI</strong><small>IT SOLUTIONS</small></span>
+      </div>
+      <p class="required-entry-eyebrow"><span></span> LET'S GET YOUR PC RIGHT</p>
+      <h2 id="required-entry-title">Welcome to AAROHI.</h2>
+      <p class="required-entry-description" id="required-entry-description">Enter your name and Indian mobile number to explore our PC builds and custom builder.</p>
+      <form id="required-entry-form" novalidate>
+        <label class="required-entry-field" for="required-entry-name">Your name
+          <input id="required-entry-name" name="visitorName" type="text" required minlength="2" maxlength="80" autocomplete="name" autocapitalize="words" placeholder="Enter your full name" />
+        </label>
+        <label class="required-entry-field" for="required-entry-phone">Indian mobile number
+          <span class="required-entry-phone-wrap"><span class="required-entry-country-code" aria-label="India country code">+91</span><input id="required-entry-phone" name="visitorPhone" type="tel" required inputmode="numeric" autocomplete="tel-national" minlength="10" maxlength="10" pattern="[0-9]{10}" placeholder="10-digit mobile number" aria-describedby="required-entry-phone-help" /></span>
+          <small id="required-entry-phone-help">Enter exactly 10 digits after +91.</small>
+        </label>
+        <label class="required-entry-consent" for="required-entry-consent">
+          <input id="required-entry-consent" name="privacyPolicyConsent" type="checkbox" required aria-describedby="required-entry-consent-help" />
+          <span>I have read and agree to the <a href="privacy-policy.html" target="_blank" rel="noopener noreferrer">Privacy Policy</a>, including its explanation of how my name, mobile number and PC category/page visits may be used.</span>
+        </label>
+        <p class="required-entry-error" id="required-entry-error" role="alert" aria-live="polite" hidden></p>
+        <button class="required-entry-submit" type="submit">Continue to website <span aria-hidden="true">→</span></button>
+      </form>
+      <p class="required-entry-privacy" id="required-entry-consent-help">After you accept the Privacy Policy, your name and mobile number may be associated with the PC categories you open. Category-visit notifications are sent to AAROHI IT SOLUTIONS for customer follow-up. Mobile numbers are not verified by OTP in this version.</p>
+    </section>
+  </div>
+  <div class="announcement-bar">
+    <span class="announcement-dot"></span>
+    <span>Custom-built PCs. Thoughtful advice. Support that stays with you.</span>
+    <a href="#how-it-works">How it works <span aria-hidden="true">↗</span></a>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="AAROHI IT SOLUTIONS home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M4 39 20.8 7.7c1.3-2.4 4.8-2.4 6.1 0L44 39H32.8l-9-17.1L14.8 39H4Z" fill="currentColor"/><path d="M18.4 31.4h15.2l-4.7-8.7h-6.1l-4.4 8.7Z" fill="#07111f"/></svg></span>
+        <span class="brand-wordmark"><span>AAROHI</span><small>IT SOLUTIONS</small></span>
+      </a>
+
+      <button class="mobile-menu-btn icon-button" id="mobile-menu-btn" aria-label="Open navigation" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#categories">PCs by purpose <span class="chevron">⌄</span></a>
+        <a class="nav-link" href="#pc-builder">Build your PC</a>
+        <a class="nav-link" href="#builds">Budget builds</a>
+        <a class="nav-link" href="#our-work">Our work</a>
+        <a class="nav-link" href="#why-choose-us">Why choose us</a>
+        <a class="nav-link" href="#services">Services</a>
+        <a class="nav-link" href="#about">About us</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-button" id="search-open" aria-label="Search builds" title="Search builds"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></button>
+        <button class="icon-button account-button" id="account-open" aria-label="Sign in" title="My account"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.5-3.5 3.2-5.5 7-5.5s6.5 2 7 5.5"/></svg></button>
+        <div class="theme-toggle" role="group" aria-label="Choose website colour mode">
+          <button type="button" class="theme-toggle-button" data-theme-choice="day" aria-pressed="false" aria-label="Switch to Sky Blue day mode" title="Sky Blue day mode">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.2M12 19.8V22M4.93 4.93l1.56 1.56m11.02 11.02 1.56 1.56M2 12h2.2m15.6 0H22M4.93 19.07l1.56-1.56M17.51 6.49l1.56-1.56"/></svg>
+            <span>Day</span>
+          </button>
+          <button type="button" class="theme-toggle-button" data-theme-choice="night" aria-pressed="true" aria-label="Switch to Graphite Ice night mode" title="Graphite Ice night mode">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 15.1A8.8 8.8 0 0 1 8.9 3.2a9 9 0 1 0 11.9 11.9Z"/></svg>
+            <span>Night</span>
+          </button>
+        </div>
+        <a class="button button-small button-primary nav-cta" href="#contact">Get a quote <span>↗</span></a>
+      </div>
+    </div>
+    <div class="mobile-nav-panel" id="mobile-nav-panel">
+      <a href="#home">Home</a><a href="#categories">PCs by purpose</a><a href="#pc-builder">Build your PC</a><a href="#builds">Budget builds</a><a href="#our-work">Our work</a><a href="#why-choose-us">Why choose us</a><a href="#services">Services</a><a href="#about">About us</a><a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section" id="home">
+      <div class="hero-image" aria-hidden="true"></div>
+      <div class="hero-grid-glow" aria-hidden="true"></div>
+      <div class="hero-spotlight-glow" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> CUSTOM PC BUILDS <span class="eyebrow-separator">/</span> UPGRADES <span class="eyebrow-separator">/</span> SUPPORT</div>
+          <h1 aria-label="Your dream PC. Built your way. Custom PCs. Smarter solutions."><span class="hero-typewriter-line hero-typewriter-static" id="hero-typewriter-first" aria-hidden="true"></span><br /><span class="hero-typewriter-line hero-typewriter-accent" id="hero-typewriter-second" aria-hidden="true"></span></h1>
+          <p class="hero-lead">A great PC starts with what <em>you</em> need. Tell us your goals and budget — we’ll help you choose the right components without the guesswork.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#categories">Explore PCs <span class="button-arrow">→</span></a>
+            <a class="button button-ghost" href="#pc-builder"><span class="button-icon">✣</span> Build my PC</a>
+          </div>
+          <div class="hero-assurances">
+            <div class="assurance"><span class="assurance-icon">◇</span><span><strong>Component guidance</strong><small>Choices that make sense</small></span></div>
+            <div class="assurance"><span class="assurance-icon">⌁</span><span><strong>Careful assembly</strong><small>Built with attention</small></span></div>
+            <div class="assurance"><span class="assurance-icon">◉</span><span><strong>Ongoing support</strong><small>Help after the build</small></span></div>
+          </div>
+        </div>
+        <div class="hero-floating-card">
+          <span class="live-dot"></span><span>Made around your budget</span><span class="floating-card-icon">↗</span>
+        </div>
+      </div>
+      <div class="hero-bottom-line" aria-hidden="true"></div>
+    </section>
+
+    <section class="category-section section-light" id="categories">
+      <div class="container">
+        <div class="section-heading section-heading-light">
+          <div><p class="eyebrow eyebrow-dark">FIND YOUR FIT</p><h2>What are you building for?</h2><p class="section-intro">Start with how you’ll use your PC. We’ll help you find a sensible build for the way you work, play and create.</p></div>
+          <button class="text-link text-link-dark" id="view-all-categories">Explore all categories <span>→</span></button>
+        </div>
+        <div class="category-grid">
+          <button class="category-card" data-category="Gaming" style="--category-image:url('assets/category-gaming.jpg')"><span class="category-top"><span class="category-icon">⌘</span><span class="category-go">↗</span></span><span class="category-bottom"><strong>Gaming PCs</strong><small>More frames. More fun.</small></span></button>
+          <button class="category-card" data-category="Office" style="--category-image:url('assets/category-office.jpg')"><span class="category-top"><span class="category-icon">▤</span><span class="category-go">↗</span></span><span class="category-bottom"><strong>Office PCs</strong><small>Reliable everyday work.</small></span></button>
+          <button class="category-card" data-category="Student" style="--category-image:url('assets/category-student.jpg')"><span class="category-top"><span class="category-icon">⌂</span><span class="category-go">↗</span></span><span class="category-bottom"><strong>Student PCs</strong><small>Learn. Create. Grow.</small></span></button>
+          <button class="category-card" data-category="Programming" style="--category-image:url('assets/category-programming.jpg')"><span class="category-top"><span class="category-icon">&lt;/&gt;</span><span class="category-go">↗</span></span><span class="category-bottom"><strong>Programming PCs</strong><small>Build, test, innovate.</small></span></button>
+          <button class="category-card" data-category="Creator" style="--category-image:url('assets/category-creator.jpg')"><span class="category-top"><span class="category-icon">▣</span><span class="category-go">↗</span></span><span class="category-bottom"><strong>Creator PCs</strong><small>Design without limits.</small></span></button>
+          <button class="category-card" data-category="Upgrades" style="--category-image:url('assets/category-upgrades.jpg')"><span class="category-top"><span class="category-icon">⤴</span><span class="category-go">↗</span></span><span class="category-bottom"><strong>PC Upgrades</strong><small>Get more from your PC.</small></span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="builds-section section-dark" id="builds">
+      <div class="container">
+        <div class="section-heading section-heading-dark">
+          <div><p class="eyebrow">POPULAR STARTING POINTS</p><h2>Builds worth a closer look<span class="title-dot">.</span></h2><p class="section-intro">From our lowest-cost office and student PC to performance systems, choose a practical starting point and adjust it to your needs.</p></div>
+          <div class="build-heading-actions"><span class="price-note">Indicative prices · final quote confirmed before order</span><button class="text-link" id="clear-filter" hidden>Show all builds <span>↗</span></button></div>
+        </div>
+        <div class="build-filter-row" aria-label="Filter builds">
+          <button class="filter-chip active" data-filter="All">All builds</button><button class="filter-chip" data-filter="Gaming">Gaming</button><button class="filter-chip" data-filter="Creator">Creator</button><button class="filter-chip" data-filter="Office">Office</button><button class="filter-chip" data-filter="Student">Student</button>
+        </div>
+        <div class="build-compare-toolbar" aria-label="Compare PC builds">
+          <div><strong>Compare builds</strong><span id="build-compare-help">Choose up to 3 PCs to compare their purpose, estimated price and included specifications.</span></div>
+          <div class="build-compare-toolbar-actions"><span id="build-compare-count" aria-live="polite">0 of 3 selected</span><button type="button" class="build-compare-open" id="build-compare-open" disabled>Compare selected <span>↗</span></button></div>
+        </div>
+        <div class="build-grid" id="build-grid">
+          <article class="build-card build-card-featured budget-build-card" id="budget-build-card" data-category="Office Student" data-build-id="budget" data-open-budget-build tabindex="0" aria-haspopup="dialog" aria-controls="budget-build-overlay" aria-label="Open Lowest and Efficient Build details">
+            <div class="build-image-wrap budget-cabinet-wrap"><span class="build-badge badge-slate">Best for Office &amp; Study</span><img src="assets/cabinet-classic-transparent.png" alt="Black-and-white classic desktop tower cabinet with transparent background" class="build-image build-image-office budget-cabinet-image" /></div>
+            <div class="build-details"><div class="build-type">BUDGET · OFFICE · STUDENT</div><h3>Lowest &amp; Efficient Build</h3><p class="build-summary">A practical choice for Excel, office work, online classes and student tasks. Simple cabinet, no RGB.</p><div class="build-price">₹17,000–₹18,000 <small>Open build to choose your setup</small></div><div class="spec-list"><span>i3 3rd Gen</span><span>H61 + 8 GB DDR3</span><span>250 GB HDD + 128 GB SSD</span><span>PSU + basic cabinet</span></div><button class="build-compare-toggle" type="button" data-compare-build="budget" aria-pressed="false">＋ Compare build</button><div class="build-card-cta"><span>View build details</span><span aria-hidden="true">→</span></div></div>
+          </article>
+          <article class="build-card build-card-featured budget-build-card" data-category="Student Office" data-build-id="student-entry" data-open-build tabindex="0" aria-haspopup="dialog" aria-controls="build-details-overlay" aria-label="Open Student PC — Entry Level details">
+            <div class="build-image-wrap"><span class="build-badge badge-slate">Lowest-Cost Student</span><img src="assets/cabinet-classic-transparent.png" alt="Desktop PC tower illustration" class="build-image" /></div>
+            <div class="build-details"><div class="build-type">STUDENT · ENTRY LEVEL</div><h3>Student PC — Entry Level</h3><p class="build-summary">Affordable desktop for browser-based learning, PDFs, presentations, online classes and Microsoft Office.</p><div class="build-price">₹14,500–₹15,500 <small>indicative estimate · confirm final quote</small></div><div class="spec-list"><span>Intel Core i3 3rd Gen</span><span>H61 motherboard · 8 GB DDR3</span><span>128 GB SSD + 250 GB HDD</span><span>Integrated graphics</span><span>Keyboard + mouse FREE</span></div><button class="build-compare-toggle" type="button" data-compare-build="student-entry" aria-pressed="false">＋ Compare build</button><div class="build-card-cta"><span>View build details</span><span aria-hidden="true">→</span></div></div>
+          </article>
+          <article class="build-card" data-category="Student" data-build-id="student-mid" data-open-build tabindex="0" aria-haspopup="dialog" aria-controls="build-details-overlay" aria-label="Open Student PC — Mid Level details">
+            <div class="build-image-wrap"><span class="build-badge badge-blue">Student PC · Mid Level</span><img src="assets/cabinet-classic-transparent.png" alt="Desktop PC tower illustration" class="build-image" /></div>
+            <div class="build-details"><div class="build-type">STUDENT · MID LEVEL</div><h3>Student PC — Mid Level</h3><p class="build-summary">More comfortable multitasking for many browser tabs, Office, online classes, basic photo editing and beginner coding.</p><div class="build-price">₹17,000–₹20,000 <small>indicative estimate · confirm final quote</small></div><div class="spec-list"><span>Intel Core i5 3rd Gen</span><span>H61 motherboard · 8 GB DDR3</span><span>256 GB SSD</span><span>Integrated graphics</span><span>Keyboard + mouse FREE</span></div><button class="build-compare-toggle" type="button" data-compare-build="student-mid" aria-pressed="false">＋ Compare build</button><div class="build-card-cta"><span>View build details</span><span aria-hidden="true">→</span></div></div>
+          </article>
+          <article class="build-card" data-category="Office" data-build-id="office-entry" data-open-build tabindex="0" aria-haspopup="dialog" aria-controls="build-details-overlay" aria-label="Open Office PC — Starting Build details">
+            <div class="build-image-wrap"><span class="build-badge badge-slate">Office Starter</span><img src="assets/cabinet-classic-transparent.png" alt="Desktop PC tower illustration" class="build-image" /></div>
+            <div class="build-details"><div class="build-type">OFFICE · ENTRY LEVEL</div><h3>Office PC — Starting Build</h3><p class="build-summary">For Word, Excel, billing, email, web browsing, printing and common office software.</p><div class="build-price">₹14,500–₹16,000 <small>indicative estimate · confirm final quote</small></div><div class="spec-list"><span>Intel Core i3 3rd Gen</span><span>H61 motherboard · 8 GB DDR3</span><span>128 GB SSD + 250 GB HDD</span><span>Simple cabinet</span><span>Keyboard + mouse FREE</span></div><button class="build-compare-toggle" type="button" data-compare-build="office-entry" aria-pressed="false">＋ Compare build</button><div class="build-card-cta"><span>View build details</span><span aria-hidden="true">→</span></div></div>
+          </article>
+          <article class="build-card" data-category="Office" data-build-id="office-mid" data-open-build tabindex="0" aria-haspopup="dialog" aria-controls="build-details-overlay" aria-label="Open Office PC — Mid Level details">
+            <div class="build-image-wrap"><span class="build-badge badge-blue">Office Value</span><img src="assets/cabinet-classic-transparent.png" alt="Desktop PC tower illustration" class="build-image" /></div>
+            <div class="build-details"><div class="build-type">OFFICE · MID LEVEL</div><h3>Office PC — Mid Level</h3><p class="build-summary">For heavier spreadsheets, multitasking, accounting tools, video meetings and everyday business work.</p><div class="build-price">₹17,000–₹20,000 <small>indicative estimate · confirm final quote</small></div><div class="spec-list"><span>Intel Core i5 4th Gen</span><span>H81 motherboard · 8 GB DDR3</span><span>256 GB SSD</span><span>Integrated graphics</span><span>Keyboard + mouse FREE</span></div><button class="build-compare-toggle" type="button" data-compare-build="office-mid" aria-pressed="false">＋ Compare build</button><div class="build-card-cta"><span>View build details</span><span aria-hidden="true">→</span></div></div>
+          </article>
+          <article class="build-card" data-category="Programming Student" data-build-id="programming-entry" data-open-build tabindex="0" aria-haspopup="dialog" aria-controls="build-details-overlay" aria-label="Open Programming PC — Entry Level details">
+            <div class="build-image-wrap"><span class="build-badge badge-purple">Coding Starter</span><img src="assets/cabinet-classic-transparent.png" alt="Desktop PC tower illustration" class="build-image" /></div>
+            <div class="build-details"><div class="build-type">PROGRAMMING · ENTRY LEVEL</div><h3>Programming PC — Entry Level</h3><p class="build-summary">For VS Code, Python, C/C++, web development, Git and beginner database coursework.</p><div class="build-price">₹17,000–₹20,000 <small>indicative estimate · confirm final quote</small></div><div class="spec-list"><span>Intel Core i5 4th Gen</span><span>H81 motherboard · 8 GB DDR3</span><span>256 GB SSD</span><span>Integrated graphics</span><span>Keyboard + mouse FREE</span></div><button class="build-compare-toggle" type="button" data-compare-build="programming-entry" aria-pressed="false">＋ Compare build</button><div class="build-card-cta"><span>View build details</span><span aria-hidden="true">→</span></div></div>
+          </article>
+          <article class="build-card" data-category="Programming Creator" data-build-id="programming-mid" data-open-build tabindex="0" aria-haspopup="dialog" aria-controls="build-details-overlay" aria-label="Open Programming PC — Mid Level details">
+            <div class="build-image-wrap"><span class="build-badge badge-cyan">Developer Value</span><img src="assets/cabinet-classic-transparent.png" alt="Desktop PC tower illustration" class="build-image" /></div>
+            <div class="build-details"><div class="build-type">PROGRAMMING · MID LEVEL</div><h3>Programming PC — Mid Level</h3><p class="build-summary">For IDEs, local development servers, Android Studio with sensible project sizes, and more simultaneous apps.</p><div class="build-price">₹23,000–₹28,000 <small>indicative estimate · confirm final quote</small></div><div class="spec-list"><span>Intel Core i5 6th Gen</span><span>H110 motherboard · 8 GB DDR4</span><span>512 GB NVMe SSD</span><span>Integrated graphics where CPU supports it</span><span>Keyboard + mouse FREE</span></div><button class="build-compare-toggle" type="button" data-compare-build="programming-mid" aria-pressed="false">＋ Compare build</button><div class="build-card-cta"><span>View build details</span><span aria-hidden="true">→</span></div></div>
+          </article>
+          <article class="build-card" data-category="Gaming Student" data-build-id="gaming-entry" data-open-build tabindex="0" aria-haspopup="dialog" aria-controls="build-details-overlay" aria-label="Open Gaming PC — Entry Level details">
+            <div class="build-image-wrap"><span class="build-badge badge-blue">Entry-Level Gaming</span><img src="assets/cabinet-classic-transparent.png" alt="Desktop PC tower illustration" class="build-image" /></div>
+            <div class="build-details"><div class="build-type">GAMING · ENTRY LEVEL</div><h3>Gaming PC — Entry Level</h3><p class="build-summary">Budget gaming for lighter esports titles and older games at low settings; frame rates depend on the exact GPU and game.</p><div class="build-price">₹19,000–₹23,000 <small>indicative estimate · confirm final quote</small></div><div class="spec-list"><span>Intel Core i7 3rd Gen</span><span>H61 motherboard · 8 GB DDR3</span><span>GT 740 graphics</span><span>128 GB SSD</span><span>Keyboard + mouse FREE</span></div><button class="build-compare-toggle" type="button" data-compare-build="gaming-entry" aria-pressed="false">＋ Compare build</button><div class="build-card-cta"><span>View build details</span><span aria-hidden="true">→</span></div></div>
+          </article>
+          <article class="build-card" data-category="Gaming" data-build-id="gaming-mid" data-open-build tabindex="0" aria-haspopup="dialog" aria-controls="build-details-overlay" aria-label="Open Gaming PC — Mid Level details">
+            <div class="build-image-wrap"><span class="build-badge badge-cyan">Mid-Level Gaming</span><img src="assets/cabinet-classic-transparent.png" alt="Desktop PC tower illustration" class="build-image" /></div>
+            <div class="build-details"><div class="build-type">GAMING · MID LEVEL</div><h3>Gaming PC — Mid Level</h3><p class="build-summary">A stronger gaming starting point for newer titles; choose the GPU based on target resolution, FPS and budget.</p><div class="build-price">₹48,000–₹55,000 <small>indicative estimate · confirm final quote</small></div><div class="spec-list"><span>Intel Core i5 6th Gen</span><span>H110 motherboard · 8 GB DDR4</span><span>RTX 3050 graphics (listed price range)</span><span>256 GB SSD</span><span>Keyboard + mouse FREE</span></div><button class="build-compare-toggle" type="button" data-compare-build="gaming-mid" aria-pressed="false">＋ Compare build</button><div class="build-card-cta"><span>View build details</span><span aria-hidden="true">→</span></div></div>
+          </article>
+        </div>
+        <div class="disclaimer-line"><span class="disclaimer-icon">i</span> The lowest-budget option appears first within Office/Student and Gaming categories. RAM and storage display the supplied indicative price ranges; final prices depend on exact model, stock and warranty. Prices are starting offers and are subject to final stock and quotation confirmation. The budget build is intended for basic office, Excel, online classes and student use; confirm the exact parts and warranty before ordering.</div>
+      </div>
+    </section>
+
+
+    <section class="showcase-section" id="our-work">
+      <div class="container">
+        <div class="section-heading showcase-heading">
+          <div>
+            <p class="eyebrow">AAROHI BUILD SHOWCASE</p>
+            <h2>Our Completed PC Builds<span class="title-dot">.</span></h2>
+            <p class="section-intro">Real PC setups assembled by AAROHI IT SOLUTIONS in Pune and Kolhapur.</p>
+          </div>
+        </div>
+        <div class="showcase-grid showcase-project-grid">
+          <article class="showcase-card showcase-project-card">
+            <div class="showcase-image-wrap">
+              <img src="assets/aarohi-office-pune.jpg" alt="Office PC setup built by AAROHI IT SOLUTIONS in Pune, with monitor, desktop tower, keyboard and mouse" loading="lazy" />
+              <div class="showcase-project-tags" aria-label="Office PC, Pune, work and study">
+                <span class="showcase-project-tag">PUNE</span>
+                <span class="showcase-project-tag">OFFICE USE</span>
+                <span class="showcase-project-tag">WORK &amp; STUDY</span>
+              </div>
+              <span class="showcase-image-label">01 / OFFICE PC</span>
+            </div>
+            <div class="showcase-card-content">
+              <p class="showcase-kicker">EVERYDAY PRODUCTIVITY</p>
+              <h3>Office PC — Pune</h3>
+              <p>Office desktop setup built in Pune for everyday work, documents, browsing, email and study tasks.</p>
+            </div>
+          </article>
+          <article class="showcase-card showcase-project-card">
+            <div class="showcase-image-wrap">
+              <img src="assets/aarohi-entry-gaming-pimpri.jpg" alt="Entry-level RGB gaming PC setup built in Pimpri-Chinchwad, Pune" loading="lazy" />
+              <div class="showcase-project-tags" aria-label="Pimpri-Chinchwad, Pune, entry-level gaming">
+                <span class="showcase-project-tag">PIMPRI-CHINCHWAD</span>
+                <span class="showcase-project-tag">PUNE</span>
+                <span class="showcase-project-tag">ENTRY-LEVEL GAMING</span>
+              </div>
+              <span class="showcase-image-label">02 / ENTRY-LEVEL GAMING</span>
+            </div>
+            <div class="showcase-card-content">
+              <p class="showcase-kicker">GAMING STARTER BUILD</p>
+              <h3>Entry-Level Gaming PC — Pimpri-Chinchwad</h3>
+              <p>Entry-level gaming setup built in Pimpri-Chinchwad, Pune, featuring an RGB cabinet and a complete desktop arrangement.</p>
+            </div>
+          </article>
+          <article class="showcase-card showcase-project-card">
+            <div class="showcase-image-wrap">
+              <img src="assets/aarohi-high-gaming-kolhapur.jpg" alt="High-level RGB gaming PC setup built by AAROHI IT SOLUTIONS in Kolhapur" loading="lazy" />
+              <div class="showcase-project-tags" aria-label="Kolhapur, high-level gaming, RGB setup">
+                <span class="showcase-project-tag">KOLHAPUR</span>
+                <span class="showcase-project-tag">HIGH-LEVEL GAMING</span>
+                <span class="showcase-project-tag">RGB SETUP</span>
+              </div>
+              <span class="showcase-image-label">03 / HIGH-LEVEL GAMING</span>
+            </div>
+            <div class="showcase-card-content">
+              <p class="showcase-kicker">PERFORMANCE &amp; RGB</p>
+              <h3>High-Level Gaming PC — Kolhapur</h3>
+              <p>High-level gaming setup completed in Kolhapur, with a large display, RGB lighting and a gaming-focused desk arrangement.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="customizer-section section-muted" id="customizer">
+      <div class="container customizer-layout">
+        <div class="customizer-copy"><p class="eyebrow eyebrow-dark">YOUR BUILD, YOUR CALL</p><h2>Have something specific in mind?</h2><p>Tell us the games you play, the software you use or the budget you’re working with. We’ll help map out a build that makes sense.</p><div class="customizer-points"><div><span class="check-icon">✓</span><span><strong>Choose your priorities</strong><small>Gaming, study, work or creation.</small></span></div><div><span class="check-icon">✓</span><span><strong>Stay close to your budget</strong><small>Understand the choices before committing.</small></span></div><div><span class="check-icon">✓</span><span><strong>Review before ordering</strong><small>Confirm components and pricing first.</small></span></div></div><a class="button button-primary" href="#pc-builder">Start a custom build <span>→</span></a></div>
+        <div class="customizer-preview">
+          <div class="preview-header"><span class="preview-status"><span class="live-dot"></span> BUILD PLANNER</span><span class="preview-step">01 <i>/</i> 03</span></div>
+          <div class="preview-title-row"><div><small>LET'S START WITH THE BASICS</small><h3>What will you use your PC for?</h3></div><span class="preview-spark">✳</span></div>
+          <div class="preview-options">
+            <button class="preview-option" data-preview-purpose="Gaming"><span class="option-symbol">⌘</span><span><strong>Gaming</strong><small>FPS, AAA, esports</small></span><span class="option-arrow">↗</span></button>
+            <button class="preview-option" data-preview-purpose="Work & Study"><span class="option-symbol">▤</span><span><strong>Work & study</strong><small>Daily productivity</small></span><span class="option-arrow">↗</span></button>
+            <button class="preview-option" data-preview-purpose="Creation"><span class="option-symbol">▣</span><span><strong>Creation</strong><small>Editing, design, coding</small></span><span class="option-arrow">↗</span></button>
+          </div>
+          <a class="preview-continue" href="#pc-builder">Continue to component builder <span>→</span></a>
+          <div class="preview-footnote"><span>⌁</span> No pressure to buy. Start with a conversation.</div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="pc-builder-section section-light" id="pc-builder">
+      <div class="container">
+        <div class="section-heading section-heading-light builder-section-heading">
+          <div><p class="eyebrow">MAKE IT YOURS</p><h2>Build your PC, part by part<span class="title-dot">.</span></h2><p class="section-intro">Choose the components that fit your needs. Your estimated total updates as you build, and you can send the configuration to us as a ready-made WhatsApp or email draft.</p></div>
+          <span class="builder-live-tag"><span class="live-dot"></span> Interactive builder</span>
+        </div>
+        <div class="platform-picker" id="platform-picker" aria-labelledby="platform-picker-title">
+          <div class="platform-picker-heading"><span class="builder-step">01</span><div><h3 id="platform-picker-title">First, choose your processor platform</h3><p>We'll show processors and motherboards that match your choice.</p></div></div>
+          <div class="platform-choice-grid">
+            <button class="platform-choice" type="button" data-platform="intel" aria-pressed="false">
+              <div class="platform-choice-top"><span class="platform-brand-mark intel-mark">intel</span><span class="platform-select-indicator" aria-hidden="true">✓</span></div>
+              <div class="platform-processor-art intel-processor-art">
+  <img
+    src="https://store.dex.com/cdn/shop/files/core-i5-13500e-processor-medical-dex-511440.jpg?v=1777626308&width=1946"
+    alt="Intel Core i5 desktop processor"
+    loading="lazy"
+  />
+</div>
+              <h4>Intel</h4>
+              <p>Great for balanced everyday computing, productivity and a broad range of CPU options.</p>
+              <ul><li>Strong choice for office work and multitasking</li><li>Many models include integrated graphics; check the exact CPU</li><li>Wide choice of entry-level to high-performance systems</li></ul>
+              <span class="platform-choose-label">Choose Intel <span>→</span></span>
+            </button>
+            <button class="platform-choice" type="button" data-platform="amd" aria-pressed="false">
+              <div class="platform-choice-top"><span class="platform-brand-mark amd-mark">AMD</span><span class="platform-select-indicator" aria-hidden="true">✓</span></div>
+              <div class="platform-processor-art amd-processor-art">
+  <img
+    src="https://touch.com.ua/upload/iblock/891/sxcbe4di66dcr110d8i3z4pgnxnzv3ce.jpg"
+    alt="AMD Ryzen 5 desktop processor"
+    loading="lazy"
+  />
+</div>
+              <h4>AMD</h4>
+              <p>Great for gaming-focused builds and strong multi-core performance across many price points.</p>
+              <ul><li>Excellent options for gaming and creator workloads</li><li>Some Ryzen G-series CPUs offer integrated graphics</li><li>AM4 and AM5 platforms offer different upgrade paths</li></ul>
+              <span class="platform-choose-label">Choose AMD <span>→</span></span>
+            </button>
+          </div>
+          <p class="platform-note"><strong>Need help deciding?</strong> These are general guidelines, not strict rules. Performance depends on the exact processor, graphics card, workload and budget.</p>
+        </div>
+        <div class="pc-builder-layout" id="pc-builder-layout" hidden>
+          <form id="component-builder" class="component-builder-form">
+            <div class="builder-form-top"><div><span class="builder-step">02</span><span>YOUR COMPONENTS</span></div><button class="change-platform-button" id="change-platform" type="button">← Change platform</button><span class="builder-small-note">Indicative prices in INR</span></div>
+            <div class="component-grid">
+              <label class="component-field"><span>Processor (CPU)</span><select id="builder-cpu" name="cpu" required></select><small>Only processors with a supported motherboard choice are shown. Items marked “Price to confirm” are priced by quote.</small><small class="parts-contact-note">Need a specific processor, motherboard model or compatibility details? <a class="parts-whatsapp-link" href="https://wa.me/919404807266?text=Hello%20AAROHI%20IT%20SOLUTIONS%2C%20I%20need%20help%20with%20a%20specific%20processor%20and%20motherboard." target="_blank" rel="noopener noreferrer">Contact us on WhatsApp ↗</a></small></label>
+              <p class="parts-assurance-note"><strong>AAROHI parts policy:</strong> New parts only — no second-hand components. Parts are tested before delivery.</p>
+              <label class="component-field"><span>Motherboard</span><select id="builder-motherboard" name="motherboard" required></select><small id="motherboard-help">Matched to the selected CPU socket.</small></label>
+              <label class="component-field"><span>Memory (RAM)</span><select id="builder-ram" name="ram" required></select><small id="ram-help">Matched to your motherboard type.</small></label>
+              <label class="component-field"><span>Graphics card (GPU)</span><select id="builder-gpu" name="gpu" required></select><small id="gpu-help">GPU choice depends on your games and apps.</small><small class="parts-contact-note">Looking for a more specific GPU or a model not listed here? <a class="parts-whatsapp-link" href="https://wa.me/919404807266?text=Hello%20AAROHI%20IT%20SOLUTIONS%2C%20please%20help%20me%20with%20a%20specific%20graphics%20card%20and%20its%20price." target="_blank" rel="noopener noreferrer">Contact us on WhatsApp ↗</a></small></label>
+              <label class="component-field"><span>Storage</span><select id="builder-storage" name="storage" required></select><small>SSD capacity can be upgraded later.</small></label>
+              <label class="component-field"><span>Power supply (PSU)</span><select id="builder-psu" name="psu" required></select><small id="psu-help">Final wattage should be checked.</small></label>
+              <label class="component-field"><span>Cabinet / case</span><select id="builder-case" name="case" required></select><small>Pick airflow or an RGB style.</small></label>
+              <label class="component-field"><span>Monitor</span><select id="builder-monitor" name="monitor" required></select><small>Choose tower-only if you have a display.</small></label>
+              <label class="component-field component-field-wide"><span>Keyboard & mouse</span><select id="builder-peripherals" name="peripherals" required></select></label>
+            </div>
+            <div class="builder-extra-fields">
+              <label class="component-field"><span>Your name <em>(optional)</em></span><input id="builder-customer-name" type="text" name="customerName" autocomplete="name" placeholder="Name for the quote" maxlength="80" /></label>
+              <label class="component-field"><span>Mobile number <em>(optional)</em></span><input id="builder-customer-phone" type="tel" name="customerPhone" inputmode="tel" autocomplete="tel" pattern="[0-9+() -]{8,18}" placeholder="Phone number" /></label>
+              <label class="component-field component-field-wide"><span>Build purpose / notes <em>(optional)</em></span><textarea id="builder-notes" name="notes" rows="2" placeholder="e.g. Valorant at 144 FPS, college work, future upgrades..." maxlength="600"></textarea></label>
+            </div>
+            <p class="builder-disclaimer"><span>ⓘ</span> These are example parts and estimate prices for the frontend preview. Compatibility, stock, warranty and final prices must be confirmed before purchase.</p>
+          </form>
+          <div class="builder-right-rail">
+            <aside class="cabinet-showcase-card" aria-labelledby="assembly-title">
+              <div class="assembly-card-header">
+                <div>
+                  <span class="assembly-overline">LIVE PC PREVIEW</span>
+                  <h3 id="assembly-title">PC preview</h3>
+                </div>
+                <span class="assembly-progress-percent" id="assembly-progress-percent">0%</span>
+              </div>
+              <div class="assembly-stage">
+                <svg id="cabinet-scene" class="cabinet-scene" viewBox="0 0 360 300" role="img" aria-label="Animated preview of a desktop PC and monitor">
+                  <defs>
+                    <linearGradient id="caseBodyGradient" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="#f8fbff" />
+                      <stop offset="1" stop-color="#cfdeec" />
+                    </linearGradient>
+                    <linearGradient id="glassGradient" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="#edf7ff" stop-opacity=".95" />
+                      <stop offset="1" stop-color="#b8d7ef" stop-opacity=".75" />
+                    </linearGradient>
+                    <linearGradient id="monitorGradient" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="#7cc7ff" />
+                      <stop offset="1" stop-color="#1b70cf" />
+                    </linearGradient>
+                    <filter id="cabinetSoftGlow" x="-60%" y="-60%" width="220%" height="220%">
+                      <feGaussianBlur stdDeviation="3" result="blur" />
+                      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+                    </filter>
+                  </defs>
+                  <ellipse cx="205" cy="274" rx="120" ry="12" fill="#9ab6d2" opacity=".2" />
+                  <g id="install-monitor" class="cabinet-install install-monitor">
+                    <rect x="17" y="180" width="79" height="56" rx="5" fill="#22384f" />
+                    <rect x="21" y="184" width="71" height="47" rx="3" fill="url(#monitorGradient)" />
+                    <path d="M24 224 L47 202 L61 214 L75 194 L90 211 L90 229 L24 229Z" fill="#bde9ff" opacity=".72" />
+                    <rect x="50" y="236" width="13" height="16" rx="2" fill="#8199b0" />
+                    <rect x="38" y="251" width="37" height="4" rx="2" fill="#536d87" />
+                  </g>
+                  <g class="case-shell">
+                    <path d="M114 25 Q114 19 121 19 H294 Q302 19 302 27 V258 Q302 266 294 266 H121 Q114 266 114 258 Z" fill="url(#caseBodyGradient)" stroke="#91a9c1" stroke-width="2" />
+                    <rect class="case-glass" x="127" y="34" width="133" height="217" rx="5" fill="url(#glassGradient)" stroke="#9fb8cf" stroke-width="1.4" />
+                    <path d="M135 41 H251" stroke="#fff" stroke-width="2" opacity=".75" />
+                    <path d="M271 32 H291 Q296 32 296 38 V250 Q296 255 291 255 H271 Z" fill="#aabed1" stroke="#91a9bf" />
+                    <path d="M278 42 H289 M278 48 H289 M278 54 H289" stroke="#738da7" stroke-width="2" stroke-linecap="round" />
+                    <circle cx="284" cy="238" r="3" fill="#6c8299" />
+                    <path d="M126 267 L124 275 H154 L153 267 M262 267 L261 275 H290 L288 267" fill="#8ca3b9" />
+                  </g>
+                  <g class="cabinet-fan" transform="translate(283 83)">
+                    <circle class="fan-ring" r="18" fill="#eaf5ff" stroke="#83a3c0" stroke-width="2" />
+                    <circle class="fan-core" r="4" fill="#6e8ba7" />
+                    <g class="cabinet-fan-blades" fill="#a0b9d0"><path d="M0 -4 C-12 -18 -14 -8 -5 0Z" /><path d="M4 0 C18 -12 8 -14 0 -5Z" /><path d="M0 4 C12 18 14 8 5 0Z" /><path d="M-4 0 C-18 12 -8 14 0 5Z" /></g>
+                  </g>
+                  <g class="cabinet-fan" transform="translate(283 143)">
+                    <circle class="fan-ring" r="18" fill="#eaf5ff" stroke="#83a3c0" stroke-width="2" />
+                    <circle class="fan-core" r="4" fill="#6e8ba7" />
+                    <g class="cabinet-fan-blades" fill="#a0b9d0"><path d="M0 -4 C-12 -18 -14 -8 -5 0Z" /><path d="M4 0 C18 -12 8 -14 0 -5Z" /><path d="M0 4 C12 18 14 8 5 0Z" /><path d="M-4 0 C-18 12 -8 14 0 5Z" /></g>
+                  </g>
+                  <g class="cabinet-fan" transform="translate(283 203)">
+                    <circle class="fan-ring" r="18" fill="#eaf5ff" stroke="#83a3c0" stroke-width="2" />
+                    <circle class="fan-core" r="4" fill="#6e8ba7" />
+                    <g class="cabinet-fan-blades" fill="#a0b9d0"><path d="M0 -4 C-12 -18 -14 -8 -5 0Z" /><path d="M4 0 C18 -12 8 -14 0 -5Z" /><path d="M0 4 C12 18 14 8 5 0Z" /><path d="M-4 0 C-18 12 -8 14 0 5Z" /></g>
+                  </g>
+                  <g id="install-motherboard" class="cabinet-install install-motherboard">
+                    <rect x="138" y="48" width="107" height="166" rx="4" fill="#315f68" stroke="#214852" stroke-width="2" />
+                    <path d="M148 65 H175 V82 H197 M148 110 H166 V130 H190 M196 152 H225 V173 H238 M150 184 H174" fill="none" stroke="#94cbb5" stroke-width="2" opacity=".8" />
+                    <rect x="145" y="87" width="14" height="34" rx="2" fill="#b5d3d3" />
+                    <rect x="181" y="62" width="48" height="4" rx="2" fill="#b8d7d6" />
+                    <rect x="184" y="70" width="40" height="4" rx="2" fill="#b8d7d6" />
+                    <rect x="145" y="139" width="31" height="32" rx="3" fill="#24454e" stroke="#a1c5bc" />
+                    <circle cx="150" cy="57" r="2" fill="#e4f5ff" /><circle cx="235" cy="204" r="2" fill="#e4f5ff" />
+                  </g>
+                  <g id="install-cpu" class="cabinet-install install-cpu">
+                    <rect x="163" y="91" width="37" height="37" rx="4" fill="#1a2f44" stroke="#d1e5f8" stroke-width="2" />
+                    <rect x="169" y="97" width="25" height="25" rx="2" fill="#b7d3e9" />
+                    <path d="M174 102 H189 M174 107 H189 M174 112 H189" stroke="#5d7f9a" stroke-width="2" />
+                  </g>
+                  <g id="install-ram" class="cabinet-install install-ram">
+                    <rect x="207" y="72" width="8" height="62" rx="2" fill="#202e45" stroke="#7fa5c5" />
+                    <rect x="219" y="72" width="8" height="62" rx="2" fill="#202e45" stroke="#7fa5c5" />
+                    <path d="M209 80 H213 M209 87 H213 M221 80 H225 M221 87 H225" stroke="#47c9ff" stroke-width="2" />
+                    <path d="M210 129 V134 M222 129 V134" stroke="#d0b56b" stroke-width="2" />
+                  </g>
+                  <g id="install-storage" class="cabinet-install install-storage">
+                    <rect x="202" y="143" width="32" height="18" rx="3" fill="#2e465f" stroke="#8eaec7" />
+                    <rect x="207" y="148" width="22" height="4" rx="1" fill="#9ec9e7" />
+                    <circle cx="230" cy="156" r="1.5" fill="#e1f4ff" />
+                  </g>
+                  <g id="install-gpu" class="cabinet-install install-gpu">
+                    <rect x="143" y="174" width="108" height="25" rx="4" fill="#273b53" stroke="#8faec8" stroke-width="1.5" />
+                    <rect x="150" y="179" width="21" height="15" rx="2" fill="#192a3d" stroke="#6d8daa" />
+                    <circle cx="160" cy="186.5" r="5.5" fill="#7acfff" stroke="#d9f3ff" stroke-width="1" />
+                    <circle cx="160" cy="186.5" r="1.5" fill="#315678" />
+                    <path d="M179 181 H238 M179 186 H230 M179 191 H236" stroke="#80a9c8" stroke-width="1.5" />
+                    <path d="M247 181 V194" stroke="#dfc26b" stroke-width="2" />
+                  </g>
+                  <g id="install-psu" class="cabinet-install install-psu">
+                    <rect x="143" y="218" width="93" height="24" rx="3" fill="#32465c" stroke="#8ea9c0" />
+                    <circle cx="158" cy="230" r="7" fill="#192f45" stroke="#9db8ce" />
+                    <path d="M155 230 H161 M158 227 V233" stroke="#7da1bf" stroke-width="1.5" />
+                    <path d="M172 226 H226 M172 231 H216 M172 236 H222" stroke="#7c99b5" stroke-width="1.5" />
+                  </g>
+                </svg>
+              </div>
+              <div class="assembly-progress-track" id="assembly-progress-track" role="progressbar" aria-label="PC build completion" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                <span id="assembly-progress-fill"></span>
+              </div>
+              <div class="assembly-status-row"><span id="assembly-progress-count">0 of 8 categories selected</span><span id="cabinet-finish-label">Start selecting</span></div>
+              <p class="assembly-caption" id="assembly-caption">Select parts to see them appear.</p>
+            </aside>
+            <aside class="build-summary-card" aria-labelledby="builder-summary-title">
+            <div class="summary-card-top"><span class="summary-overline">YOUR CONFIGURATION</span><span class="summary-status"><span class="live-dot"></span> Live estimate</span></div>
+            <h3 id="builder-summary-title">Your custom PC</h3>
+            <p class="summary-subtitle" id="builder-summary-purpose">A build tailored to your requirements.</p>
+            <div class="summary-total-label">ESTIMATED BUILD TOTAL</div>
+            <div class="summary-total" id="builder-total" aria-live="polite">₹0</div>
+            <div class="summary-tax-note" id="builder-summary-price-note">Final quotation confirmed by AAROHI IT SOLUTIONS.</div>
+            <div class="summary-build-progress" aria-live="polite">
+              <div class="summary-build-progress-top"><span>Build completion</span><strong id="summary-completion-label">0 of 8 selected</strong></div>
+              <div class="summary-progress-track" id="summary-progress-track" role="progressbar" aria-label="Required build categories selected" aria-valuemin="0" aria-valuemax="8" aria-valuenow="0"><span id="summary-progress-fill"></span></div>
+            </div>
+            <div class="summary-divider"></div>
+            <div class="summary-list" id="builder-summary-list"></div>
+            <div class="summary-action-stack">
+              <button class="button button-primary button-full" id="builder-whatsapp" type="button"><span class="contact-button-icon">◉</span> Continue with WhatsApp <span>↗</span></button>
+              <button class="button button-outline button-full" id="builder-email" type="button"><span class="contact-button-icon">✉</span> Prepare email enquiry <span>↗</span></button>
+              <button class="builder-reset" id="builder-reset" type="button">Reset component choices</button>
+            </div>
+            <div class="form-feedback builder-feedback" id="builder-feedback" role="status" aria-live="polite"></div>
+            <p class="summary-privacy">Your selections are placed in a draft for you to review and send. This frontend preview does not automatically transmit the message.</p>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services-section section-light" id="services">
+      <div class="container">
+        <div class="section-heading section-heading-light centered-heading"><div><p class="eyebrow eyebrow-dark">MORE THAN A BOX</p><h2>Support from parts to setup.</h2><p class="section-intro">Whether you're building from scratch or improving what you already have, start with a clear conversation.</p></div></div>
+        <div class="service-grid">
+          <article class="service-card"><div class="service-icon">▱</div><h3>Custom PC Assembly</h3><p>Get a desktop planned and assembled around your workload and budget.</p><a href="#contact" class="service-link">Discuss a build <span>→</span></a></article>
+          <article class="service-card"><div class="service-icon">↗</div><h3>Upgrades & Optimization</h3><p>Explore practical upgrades for storage, memory, graphics and everyday speed.</p><a href="#contact" class="service-link">Improve my PC <span>→</span></a></article>
+          <article class="service-card"><div class="service-icon">⌁</div><h3>Setup & Troubleshooting</h3><p>Get help with setup, component selection and common desktop issues.</p><a href="#contact" class="service-link">Get support <span>→</span></a></article>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="why-aarohi-section" id="why-choose-us">
+      <div class="container why-aarohi-layout">
+        <div class="why-aarohi-copy">
+          <p class="eyebrow">WHY CHOOSE AAROHI</p>
+          <h2>Professional PC building for <span>Pune &amp; Kolhapur.</span></h2>
+          <p>AAROHI IT SOLUTIONS focuses on personalised PC-building guidance for customers in Pune and Kolhapur. Tell us what you want your PC to do and what you want to spend — we’ll help you review suitable components and a clear configuration before you decide.</p>
+          <div class="why-area-pills"><span><i aria-hidden="true">⌖</i> Pune</span><span><i aria-hidden="true">⌖</i> Kolhapur</span><span><i aria-hidden="true">✓</i> Budget-aware planning</span></div>
+          <a class="button button-primary why-contact-cta" href="#contact">Discuss your PC build <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="why-aarohi-points">
+          <article class="why-aarohi-point"><span class="why-point-index">01</span><div><h3>Recommendations that fit your needs</h3><p>Gaming, office work, study, programming and creative tasks each need a different balance of parts.</p></div></article>
+          <article class="why-aarohi-point"><span class="why-point-index">02</span><div><h3>Compatibility-focused planning</h3><p>We check CPU, motherboard, memory and power requirements, then confirm exact models before ordering.</p></div></article>
+          <article class="why-aarohi-point"><span class="why-point-index">03</span><div><h3>Clear quotes, personal guidance</h3><p>Review the suggested configuration and final price first, with help understanding the trade-offs.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="process-section section-dark" id="how-it-works">
+      <div class="container process-layout">
+        <div class="process-intro"><p class="eyebrow">A SIMPLE PROCESS</p><h2>Good builds start with good questions<span class="title-dot">.</span></h2><p>Not sure which processor or graphics card you need? That's okay. We'll work through it together.</p><a href="#contact" class="text-link">Talk through your build <span>→</span></a></div>
+        <div class="process-steps"><div class="process-step"><span class="step-number">01</span><div><h3>Tell us what you need</h3><p>Share your use case, preferences and expected budget.</p></div><span class="step-connector"></span></div><div class="process-step"><span class="step-number">02</span><div><h3>Review your options</h3><p>We suggest suitable components and explain the trade-offs.</p></div><span class="step-connector"></span></div><div class="process-step"><span class="step-number">03</span><div><h3>Approve the final quote</h3><p>Confirm the configuration and total before moving ahead.</p></div><span class="step-connector"></span></div></div>
+      </div>
+    </section>
+
+    <section class="about-contact-section" id="about">
+      <div class="container about-contact-layout">
+        <div class="about-copy"><p class="eyebrow">AAROHI IT SOLUTIONS</p><h2>Technology should fit you.<br /><span>Not the other way around.</span></h2><p>We're building a customer-first PC service focused on sensible recommendations, understandable pricing and builds tailored to real needs. Tell us what matters to you and let's find the right starting point.</p><div class="about-values"><span><span>✳</span> Practical recommendations</span><span><span>✳</span> Clear quotations</span><span><span>✳</span> Personal assistance</span></div></div>
+        <div class="contact-card" id="contact"><div class="contact-heading"><div><p class="eyebrow eyebrow-dark">LET'S TALK HARDWARE</p><h2>Tell us about your PC.</h2><p>Share a few details and we'll know where to start.</p></div><div class="contact-symbol">↗</div></div>
+          <form id="quote-form" class="quote-form">
+            <div class="form-row"><label>Full name<input name="name" type="text" placeholder="Your name" required autocomplete="name" /></label><label>Mobile number<input name="phone" type="tel" inputmode="tel" pattern="[0-9+() -]{8,18}" placeholder="Your phone number" required autocomplete="tel" /></label></div>
+            <div class="form-row"><label>I'm interested in<select name="interest" required><option value="" disabled selected>Choose a category</option><option>Gaming PC</option><option>Office PC</option><option>Student PC</option><option>Programming PC</option><option>Creator & Editing PC</option><option>PC Upgrade / Repair</option><option>Not sure yet</option></select></label><label class="budget-range-field" for="quote-budget-range"><span class="budget-range-label-row"><span>Budget range</span><strong id="quote-budget-value" aria-live="polite" aria-atomic="true">₹18,000</strong></span><input id="quote-budget-range" name="budget" type="range" min="10000" max="250000" step="1000" value="18000" aria-label="Approximate total budget" /><small>Move the slider to change your approximate total budget.</small></label></div>
+            <label>Anything else we should know? <textarea name="message" rows="3" placeholder="Games, software, parts you already own, or what you want to achieve..."></textarea></label>
+            <label class="consent-label"><input type="checkbox" name="contactConsent" required /><span>I agree that AAROHI IT SOLUTIONS may use these details to respond to my enquiry. See the <a href="#privacy-note">privacy note</a>.</span></label>
+            <button class="button button-primary button-full" type="submit">Prepare my enquiry <span>→</span></button>
+            <p class="form-privacy" id="privacy-note">Selecting “Prepare my enquiry” opens WhatsApp with your details drafted. Review the message and press Send to contact AAROHI IT SOLUTIONS.</p>
+            <div class="form-feedback" id="form-feedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main"><a class="brand footer-brand" href="#home"><span class="brand-mark"><svg viewBox="0 0 48 48"><path d="M4 39 20.8 7.7c1.3-2.4 4.8-2.4 6.1 0L44 39H32.8l-9-17.1L14.8 39H4Z" fill="currentColor"/><path d="M18.4 31.4h15.2l-4.7-8.7h-6.1l-4.4 8.7Z" fill="#07111f"/></svg></span><span class="brand-wordmark"><span>AAROHI</span><small>IT SOLUTIONS</small></span></a><p>Custom PCs, thoughtful guidance, and support for the setup you need.</p><div class="footer-links"><a href="#categories">Explore PCs</a><a href="#builds">Budget builds</a><a href="#our-work">Our work</a><a href="#why-choose-us">Why choose us</a><a href="#services">Services</a><a href="#contact">Contact</a></div></div>
+    <div class="container footer-bottom"><span>© <span id="current-year">2026</span> AAROHI IT SOLUTIONS. All rights reserved.</span><span>Built around your needs. <a href="#home">Back to top ↑</a></span></div>
+  </footer>
+
+  <!-- Budget build details: monitor selection and optional accessory information -->
+  <div class="overlay" id="budget-build-overlay" aria-hidden="true">
+    <div class="overlay-backdrop" data-close-overlay></div>
+    <section class="dialog budget-build-dialog" role="dialog" aria-modal="true" aria-labelledby="budget-build-title">
+      <button class="dialog-close" data-close-overlay aria-label="Close build details">×</button>
+      <p class="eyebrow eyebrow-dark">BUDGET · OFFICE · STUDENT</p>
+      <div class="budget-dialog-hero">
+        <div class="budget-dialog-image-wrap"><img src="assets/cabinet-classic-transparent.png" alt="Black-and-white classic desktop tower cabinet with transparent background" class="budget-dialog-image"></div>
+        <div class="budget-dialog-overview">
+          <h2 id="budget-build-title">Lowest &amp; Efficient Build</h2>
+          <p class="budget-dialog-intro">A practical desktop for Excel, office work, online classes and students, with a simple non-RGB cabinet.</p>
+          <div class="budget-dialog-price-range">₹17,000 <span>–</span> ₹18,000</div>
+          <h3 class="budget-spec-heading">Build specifications</h3>
+          <div class="budget-dialog-specs" aria-label="Included components">
+            <span>Intel Core i3 3rd Gen processor</span><span>H61 motherboard</span><span>8 GB DDR3 RAM</span><span>250 GB HDD + 128 GB SSD</span><span>PSU + simple cabinet (non-RGB)</span>
+          </div>
+        </div>
+      </div>
+      <div class="budget-dialog-choicebar">
+        <div class="budget-choice-prompt">
+          <h3>Choose your option</h3>
+          <p>Select the setup that suits you.</p>
+          <div class="budget-gift-info-row">
+            <button type="button" class="gift-info-button gift-info-button-animated" id="budget-gift-info-toggle" aria-expanded="true" aria-controls="budget-gift-info">
+              <span class="gift-info-icon">i</span><span class="gift-info-label">Free accessories <small>Info for your selected option</small></span>
+              <svg class="gift-info-outline" viewBox="0 0 400 56" preserveAspectRatio="none" aria-hidden="true"><rect x="0.8" y="0.5" width="398.4" height="55" rx="6%" ry="23%" pathLength="100" vector-effect="non-scaling-stroke" /></svg>
+            </button>
+            <div class="gift-info-panel" id="budget-gift-info" hidden aria-live="polite"><strong id="budget-gift-info-title">Free gifts depend on your monitor choice</strong><p id="budget-gift-info-text">Choose a monitor option to see the accessories included free with that setup.</p></div>
+          </div>
+        </div>
+        <fieldset class="monitor-choice-group">
+          <legend class="visually-hidden">Choose your monitor setup</legend>
+          <div class="monitor-choice-options">
+            <label class="monitor-choice">
+              <input type="radio" name="budget-monitor" value="without" />
+              <span class="monitor-choice-copy"><strong>Without monitor</strong><small>Already have a display?</small></span>
+              <strong class="monitor-choice-price">₹17,000</strong>
+            </label>
+            <label class="monitor-choice">
+              <input type="radio" name="budget-monitor" value="with" />
+              <span class="monitor-choice-copy"><strong>With monitor</strong><small>PC and monitor setup</small></span>
+              <strong class="monitor-choice-price">₹18,000</strong>
+            </label>
+          </div>
+        </fieldset>
+        <div class="budget-dialog-actions">
+          <div class="budget-selected-total"><span>Selected total</span><strong id="budget-selected-price">Choose an option</strong></div>
+          <button type="button" class="button button-primary button-full" id="budget-build-continue" disabled>Next: Get a Quote <span>→</span></button>
+        </div>
+      </div>
+      <p class="budget-dialog-footnote">New parts only, tested before delivery as per AAROHI's stated parts policy. Final availability, exact components and warranty should be confirmed before order.</p>
+    </section>
+  </div>
+
+  <!-- Pre-built PC details modal. Category build cards open their own details screen. -->
+  <div class="overlay" id="build-details-overlay" aria-hidden="true">
+    <div class="overlay-backdrop" data-close-overlay></div>
+    <section class="dialog budget-build-dialog" role="dialog" aria-modal="true" aria-labelledby="build-details-title">
+      <button class="dialog-close" data-close-overlay aria-label="Close build details">×</button>
+      <p class="eyebrow eyebrow-dark" id="build-details-kicker">AAROHI RECOMMENDED BUILD</p>
+      <div class="budget-dialog-hero">
+        <div class="budget-dialog-image-wrap"><img id="build-details-image" src="assets/cabinet-classic-transparent.png" alt="Desktop PC tower illustration" class="budget-dialog-image"></div>
+        <div class="budget-dialog-overview">
+          <h2 id="build-details-title">PC Build</h2>
+          <p class="budget-dialog-intro" id="build-details-description"></p>
+          <div class="budget-dialog-price-range" id="build-details-price">Price to confirm</div>
+          <h3 class="budget-spec-heading">Suggested components</h3>
+          <div class="budget-dialog-specs" id="build-details-specs" aria-label="Suggested components"></div>
+          <label class="build-monitor-select" for="build-details-monitor">Monitor option
+            <select id="build-details-monitor"><option value="0">Tower only — I have a monitor</option><option value="3100">19-inch monitor · ₹3,000–₹3,200</option><option value="3750">22-inch monitor · ₹3,500–₹4,000</option><option value="6150">24-inch monitor · ₹5,800–₹6,500</option><option value="8500">27-inch monitor · ₹8,000–₹9,000</option></select>
+          </label>
+          <p class="build-monitor-total">Estimated total with selected monitor: <strong id="build-details-total">Choose a build</strong></p>
+        </div>
+      </div>
+      <div class="budget-dialog-actions"><button type="button" class="button button-primary button-full" id="build-details-quote">Ask about this build on WhatsApp <span>→</span></button></div>
+      <p class="budget-dialog-footnote">Budget estimates use indicative component prices. Exact model availability, compatibility, warranty and final quotation must be confirmed before purchase. Monitor price is shown as a range in the selector.</p>
+    </section>
+  </div>
+
+  <div class="overlay" id="customizer-overlay" aria-hidden="true"><div class="overlay-backdrop" data-close-overlay></div><section class="dialog planner-dialog" role="dialog" aria-modal="true" aria-labelledby="planner-title"><button class="dialog-close" data-close-overlay aria-label="Close planner">×</button><div class="planner-head"><p class="eyebrow eyebrow-dark">CUSTOM BUILD PLANNER</p><h2 id="planner-title">Let's plan your PC.</h2><p>Start with a few preferences. We'll use them to prepare a more relevant recommendation.</p></div><form id="planner-form" class="planner-form"><div class="planner-field"><label for="planner-purpose">1. What will you use it for?</label><select id="planner-purpose" name="purpose" required><option value="Gaming">Gaming</option><option value="Office">Office & business</option><option value="Student">College & study</option><option value="Programming">Programming & development</option><option value="Creator">Video editing & creation</option><option value="Upgrade">Upgrading an existing PC</option></select></div><div class="planner-field"><label for="planner-budget">2. What's your approximate budget?</label><select id="planner-budget" name="budget" required><option value="Under ₹30,000">Under ₹30,000</option><option value="₹30,000–₹50,000" selected>₹30,000–₹50,000</option><option value="₹50,000–₹80,000">₹50,000–₹80,000</option><option value="₹80,000–₹1,20,000">₹80,000–₹1,20,000</option><option value="₹1,20,000+">₹1,20,000+</option></select></div><div class="planner-field"><label for="planner-includes">3. What do you need?</label><select id="planner-includes" name="includes"><option>PC tower only</option><option>PC tower + monitor</option><option>Complete setup (PC, monitor & peripherals)</option><option>Not sure — please guide me</option></select></div><div class="planner-field"><label for="planner-notes">4. Any games, software or special requirements?</label><textarea id="planner-notes" name="notes" rows="3" placeholder="e.g. Valorant, Blender, programming, Wi-Fi, future GPU upgrade..."></textarea></div><div class="planner-actions"><button type="button" class="button button-secondary" data-close-overlay>Cancel</button><button type="submit" class="button button-primary">Continue to enquiry <span>→</span></button></div><p class="form-privacy">This planner is a frontend preview. Your choices will be carried into the enquiry form; backend saving is not enabled yet.</p><div class="form-feedback" id="planner-feedback" role="status" aria-live="polite"></div></form></section></div>
+
+  <!-- Search overlay required by the header search button and app.js search renderer. -->
+  <div class="overlay" id="search-overlay" aria-hidden="true">
+    <div class="overlay-backdrop" data-close-overlay></div>
+    <section class="dialog search-dialog" role="dialog" aria-modal="true" aria-labelledby="search-dialog-title">
+      <button class="dialog-close" data-close-overlay aria-label="Close search">×</button>
+      <p class="eyebrow eyebrow-dark">FIND YOUR NEXT PC</p>
+      <h2 id="search-dialog-title">What are you looking for?</h2>
+      <p>Search by purpose or jump straight to a custom build plan.</p>
+      <label class="search-input-wrap" for="build-search">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <input id="build-search" type="search" autocomplete="off" placeholder="Gaming, office, student, programming…" />
+      </label>
+      <div class="search-results" id="search-results" aria-live="polite"></div>
+    </section>
+  </div>
+
+  <!-- Account phone entry is a frontend preview; OTP authentication is not connected yet. -->
+  <div class="overlay" id="account-overlay" aria-hidden="true">
+    <div class="overlay-backdrop" data-close-overlay></div>
+    <section class="dialog account-dialog" role="dialog" aria-modal="true" aria-labelledby="account-dialog-title">
+      <button class="dialog-close" data-close-overlay aria-label="Close account dialog">×</button>
+      <div class="dialog-brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M4 39 20.8 7.7c1.3-2.4 4.8-2.4 6.1 0L44 39H32.8l-9-17.1L14.8 39H4Z" fill="currentColor"/><path d="M18.4 31.4h15.2l-4.7-8.7h-6.1l-4.4 8.7Z" fill="#1688ff"/></svg></div>
+      <p class="eyebrow eyebrow-dark">YOUR AAROHI PROFILE</p>
+      <h2 id="account-dialog-title">Continue with your mobile number.</h2>
+      <p>Enter your Indian mobile number to prepare your account. OTP sending and verification are not connected in this preview.</p>
+      <form id="account-form">
+        <label for="account-phone">Indian mobile number
+          <input id="account-phone" type="tel" inputmode="numeric" autocomplete="tel" required pattern="(?:\+91[ -]?)?[0-9]{10}" maxlength="14" placeholder="+91 94048 07266" />
+        </label>
+        <button class="button button-primary button-full" type="submit">Continue <span aria-hidden="true">→</span></button>
+        <p class="form-feedback" id="account-feedback" role="status" aria-live="polite"></p>
+      </form>
+      <p class="form-privacy">This preview does not send an OTP or create an account.</p>
+    </section>
+  </div>
+
+  <!-- Comparison overlay required by the pre-built PC comparison controls. -->
+  <div class="overlay" id="build-compare-overlay" aria-hidden="true">
+    <div class="overlay-backdrop" data-close-overlay></div>
+    <section class="dialog build-compare-dialog" role="dialog" aria-modal="true" aria-labelledby="build-compare-title">
+      <button class="dialog-close" data-close-overlay aria-label="Close build comparison">×</button>
+      <p class="eyebrow eyebrow-dark">SIDE-BY-SIDE VIEW</p>
+      <h2 id="build-compare-title">Compare your selected builds.</h2>
+      <p class="build-compare-intro">Review the recommended use, indicative prices and listed parts before requesting a quote.</p>
+      <div class="build-compare-content" id="build-compare-content" aria-live="polite"></div>
+      <div class="build-compare-dialog-actions">
+        <button type="button" class="button button-secondary" id="build-compare-clear">Clear selection</button>
+        <button type="button" class="button button-primary" data-close-overlay>Done</button>
+      </div>
+    </section>
+  </div>
+
+  <!-- Phone-only sticky estimate dock; hidden on tablets and computers. -->
+  <div class="mobile-build-dock" id="mobile-build-dock" hidden>
+    <div class="mobile-build-dock-copy"><span>LIVE BUILD ESTIMATE</span><strong id="mobile-build-dock-total">₹0</strong><small id="mobile-build-dock-progress">0 of 8 selected</small></div>
+    <button type="button" id="mobile-build-dock-open">View summary <span>↑</span></button>
+  </div>
+
+  <!-- Floating WhatsApp quick-contact button -->
+  <a class="whatsapp-float" data-tooltip="Need help choosing a PC? Chat with us." href="https://wa.me/919404807266?text=Hello%20there%2C%20I%20need%20a%20PC%20build.%20Could%20you%20please%20help%20me%3F" target="_blank" rel="noopener noreferrer" aria-label="Chat with AAROHI IT SOLUTIONS on WhatsApp" title="Chat on WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+      <path fill="currentColor" d="M16.03 3.1C8.97 3.1 3.23 8.83 3.23 15.89c0 2.25.59 4.46 1.72 6.4L3.12 28.9l6.77-1.78a12.78 12.78 0 0 0 6.13 1.56h.01c7.06 0 12.8-5.74 12.8-12.79 0-3.42-1.33-6.63-3.75-9.05a12.72 12.72 0 0 0-9.05-3.74Zm0 22.9h-.01a10.6 10.6 0 0 1-5.4-1.48l-.39-.23-4.02 1.06 1.07-3.92-.25-.4a10.57 10.57 0 0 1-1.63-5.64c0-5.86 4.77-10.63 10.64-10.63 2.84 0 5.51 1.11 7.52 3.12a10.56 10.56 0 0 1 3.12 7.53c0 5.86-4.77 10.63-10.65 10.63Z"/>
+      <path fill="currentColor" d="M12.06 9.35c-.24-.53-.5-.54-.73-.55h-.62c-.22 0-.57.08-.87.41-.3.32-1.14 1.11-1.14 2.7s1.17 3.14 1.33 3.36c.16.22 2.27 3.63 5.61 4.94 2.78 1.09 3.35.87 3.95.81.6-.05 1.94-.79 2.21-1.55.27-.76.27-1.41.19-1.55-.08-.14-.3-.22-.62-.38-.33-.16-1.94-.96-2.24-1.07-.3-.11-.52-.16-.73.16-.22.32-.84 1.06-1.03 1.28-.19.22-.38.24-.7.08-.33-.16-1.38-.51-2.62-1.62-.97-.86-1.62-1.93-1.81-2.26-.19-.32-.02-.5.14-.66.14-.14.33-.38.49-.57.16-.19.22-.32.33-.54.11-.22.05-.41-.03-.57-.08-.16-.71-1.75-.99-2.39Z"/>
+    </svg>
+  </a>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+  <script src="builder.js"></script>
+  <script src="theme-toggle.js"></script>
+  <!-- Standalone range handler: keeps the displayed budget live even if another script fails. -->
+  <script src="budget-slider-live.js?v=20261021b"></script>
+</body>
+</html>

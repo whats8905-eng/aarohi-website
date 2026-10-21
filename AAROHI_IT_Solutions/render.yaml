@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: aarohi-website
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: MONGODB_URI
+        sync: false
+      - key: RESEND_API_KEY
+        sync: false
+      - key: RESEND_FROM_EMAIL
+        value: "AAROHI IT SOLUTIONS <onboarding@resend.dev>"
+      - key: NOTIFICATION_EMAIL
+        sync: false
